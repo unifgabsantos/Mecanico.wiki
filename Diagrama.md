@@ -1,1 +1,1 @@
-![](https://i.ibb.co/NL2mrZD/Diagrama.png)
+![](https://i.ibb.co/wK1VtNh/Diagrama.png)
