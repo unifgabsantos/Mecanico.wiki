@@ -11,12 +11,15 @@ Avaliação -> Logo após o serviço ser realizado, o usuário poderá fazer uma
 Pagamento -> Após todo o processo será realizado o pagamento, o usuário poderá utilizar diversos métodos de pagamentos, caso o pagamento seja feito por cartão ou algo similar, o mecânico terá uma carteira no 
 próprio aplicativo, onde poderá fazer a transferência para outra conta pessoal.
 
+
+
+
+
 Mecânico 
 
 Cadastro no aplicativo ( Mecânico ) -> O processo de cadastro de aplicativo pelo mecânico será o mesmo, a única diferença sera na certificação, onde será feito um filtro para saber as qualificações do mecânico
 
-
-Melhorar o seu perfil -> 
+Melhorar o seu perfil ->  Após o cadastro no aplicativo, o mecânico poderá melhorar o seu perfil colocando descrições acadêmicas, fotos, etc.
 
 Negociação -> Após o mecânico aceitar o serviço, será aberta uma negociação entre o Usuário e o mecânico, onde será feito um acordo de valor, tempo, etc.
 
