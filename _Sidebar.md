@@ -6,6 +6,7 @@
 ## Casos de uso
 * [Geral](https://github.com/unifgabsantos/Mecanico/wiki/Casos-de-Uso---Explica%C3%A7%C3%A3o)
 * [Contatar](https://github.com/unifgabsantos/Mecanico/wiki/Contatar)
+[Buscar](https://github.com/unifgabsantos/Mecanico/wiki/Buscar)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
