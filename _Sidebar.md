@@ -7,4 +7,4 @@
 * [Explicação](https://github.com/unifgabsantos/Mecanico/wiki/Casos-de-Uso---Explica%C3%A7%C3%A3o)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
-* [O projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
+* [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
