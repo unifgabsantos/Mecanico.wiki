@@ -12,3 +12,7 @@
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
+## Casos de uso sequencia
+* [Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagramas-de-Sequ%C3%AAncia)
+
+ 
