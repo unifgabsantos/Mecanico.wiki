@@ -14,5 +14,6 @@
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
 ## Casos de uso sequencia
 * [Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
+* [Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
 
  
