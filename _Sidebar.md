@@ -15,6 +15,6 @@
 ## Casos de uso sequencia
 * [Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
 * [Controle de informações](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
-* [Controle de informações](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003)
+* [Modificar Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003)
 
  
