@@ -12,7 +12,7 @@
 6. O cliente digita o Número do cartão
 7. O cliente digita a Validade
 8. O cliente digita o CVV
-9.O cliente digita a Quantidade de Parcelas
+9. O cliente digita a Quantidade de Parcelas
 
 ** Fluxo Alternativo
 1. texto
