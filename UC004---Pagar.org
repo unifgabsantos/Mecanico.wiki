@@ -13,6 +13,8 @@
 7. O cliente digita a Validade
 8. O cliente digita o CVV
 9. O cliente digita a Quantidade de Parcelas
+10. O cliente clica em pagar
+11. O sistema faz a verificação dos dados e o processamento do pagamento
 
 ** Fluxo Alternativo
 1. texto
