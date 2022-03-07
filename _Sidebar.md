@@ -9,6 +9,7 @@
 * [UC002 - Buscar](https://github.com/unifgabsantos/Mecanico/wiki/UC002---Buscar)
 * [UC003 - Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/UC003---Cadastro)
 * [UC004 - Pagar](https://github.com/unifgabsantos/Mecanico/wiki/UC004---Pagar)
+* [UC005 - Avaliar](https://github.com/unifgabsantos/Mecanico/wiki/UC005---Avaliar)
 
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
