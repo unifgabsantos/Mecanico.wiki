@@ -8,6 +8,8 @@
 * [UC001 - Contatar](https://github.com/unifgabsantos/Mecanico/wiki/UC001---Contatar)
 * [UC002 - Buscar](https://github.com/unifgabsantos/Mecanico/wiki/UC002---Buscar)
 * [UC003 - Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/UC003---Cadastro)
+* [UC004 - Pagar](https://github.com/unifgabsantos/Mecanico/wiki/UC003---Pagar)
+
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
