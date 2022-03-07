@@ -7,15 +7,13 @@
 1. O cliente efetua o login no sistema
 2. O cliente abre a pagina de serviços e localiza o serviço para realizar o pagamento
 3. O cliente verifica se o valor está correto
-4. Nome Completo
-5. CPF
-6. Número do cartão
-7. Validade
-8. CVV
-9. Quantidade de Parcelas
+4. O cliente digita o Nome Completo
+5. O cliente digita o CPF
+6. O cliente digita o Número do cartão
+7. O cliente digita a Validade
+8. O cliente digita o CVV
+9.O cliente digita a Quantidade de Parcelas
 
-
-1. texto
 ** Fluxo Alternativo
 1. texto
 2. texto
