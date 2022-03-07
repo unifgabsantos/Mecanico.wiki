@@ -1,8 +1,12 @@
 ** Sumário
-	texto
+	Possibilita a avaliação do serviço, dando uma nota, também possibilita o cliente a receber uma nota
+
+O usuário realiza o login, após a conclusão do serviço, ambos podem ser avaliados 
+        
+
 ** Pré-Condição
-1. texto
-2. texto
+1. O serviço deve está completo, após isso o usuário deve está logado;
+2. Usuário deve estar cadastrado na plataforma;
 ** Fluxo Principal
 1. texto
 1. texto
