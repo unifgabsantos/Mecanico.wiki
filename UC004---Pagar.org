@@ -19,8 +19,8 @@
 
 
 ** Fluxo Alternativo
-1. texto
-2. texto
+1. O sistema informa que o pagamento foi efetuado com sucesso
+2. O sistema redireciona o usuario para a tela de avaliação
 ** Fluxo de Exceção
 1. texto
 ** Fim do caso de Uso
