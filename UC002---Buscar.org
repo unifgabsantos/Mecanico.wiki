@@ -1,4 +1,4 @@
-## Sumário
+** Sumário
 A busca pelo pelo mecânico, deve ser feita pelo sistema de geolocalização do próprio dispositivo, a busca será feita em um raio proximo.
 ** Pré-Condição
 1. Cadastro do mecânico feito no aplicativo, nível de conhecimento, localização e disponibilidade.
