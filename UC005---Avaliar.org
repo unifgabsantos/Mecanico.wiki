@@ -14,15 +14,15 @@ O usuário realiza o login, após a conclusão do serviço, ambos podem ser aval
 
 2. Cliente realiza a busca pelo mecânico, utilizando filtros de localização e especialidade;
 
-3.Cliente encontra o mecânico que atenda aos seus requisitos;
+ 3.Cliente encontra o mecânico que atenda aos seus requisitos;
 
-4.Cliente descreve sua necessidade e envia para o mecânico;
+ 4.Cliente descreve sua necessidade e envia para o mecânico;
 
-5.Mecânico recebe a solicitação do serviço e escolhe se deseja dar continuidade ao contato com o cliente, ou se recusa o serviço a ser prestado;
+ 5.Mecânico recebe a solicitação do serviço e escolhe se deseja dar continuidade ao contato com o cliente, ou se recusa o serviço a ser prestado;
 
-6.Mecânico realiza o serviço;
+ 6.Mecânico realiza o serviço;
 
-7.Tanto cliente quanto mecânico podem fazer a avaliação, tanto do serviço como do cliente;
+ 7.Tanto cliente quanto mecânico podem fazer a avaliação, tanto do serviço como do cliente;
 
 ** Fluxo Alternativo
 
