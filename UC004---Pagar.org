@@ -7,30 +7,13 @@
 1. O cliente efetua o login no sistema
 2. O cliente abre a pagina de serviços e localiza o serviço para realizar o pagamento
 3. O cliente insere os seguintes campos: 
-#+BEGIN_QUOTE
-3.1 Nome Completo
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-3.1 CPF
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-3.1 Número do cartão
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-3.1 Validade
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-3.1 CVV
-
-#+END_QUOTE
-#+BEGIN_QUOTE
-3.1 Quantidade de Parcelas
-#+END_QUOTE
-
+3. Nome Completo
+3. CPF
+3. Número do cartão
+3. Validade
+3. CVV
+3. Quantidade de Parcelas
+1. 1. teste
 
 1. texto
 ** Fluxo Alternativo
