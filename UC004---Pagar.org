@@ -1,11 +1,18 @@
 ** Sumário
-	texto
+      Após finalizar o serviço, será liberado um campo para o cliente realizar o pagamento.
 ** Pré-Condição
-1. texto
-2. texto
+1. Estar logado como cliente
+2. O serviço já estar finalizado
 ** Fluxo Principal
-1. texto
-1. texto
+1. O cliente efetua o login no sistema
+2. O cliente abre a pagina de serviços e localiza o serviço para realizar o pagamento
+3. O cliente insere os seguintes campos: 
+3.1 Nome Completo
+3.1 CPF
+3.1 Número do cartão
+3.1 Validade
+3.1 CVV
+3.1 Quantidade de Parcelas
 
 1. texto
 ** Fluxo Alternativo
