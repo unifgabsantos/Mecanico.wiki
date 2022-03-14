@@ -1,1 +1,1 @@
-![](https://github.com/unifgabsantos/Mecanico/blob/main/caso_uso/CasosDeUso_2.png)
+![](https://raw.githubusercontent.com/unifgabsantos/Mecanico/main/caso_uso/Diagrama_Casos_de_Usos.png)
