@@ -4,6 +4,7 @@
 * [Casos de uso](https://github.com/unifgabsantos/Mecanico/wiki/Casos-de-Uso)
 * [Protótipo](https://github.com/unifgabsantos/Mecanico/wiki/Prot%C3%B3tipo)
 * [Diagrama de Classe de Domínio](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Classe-de-Dom%C3%ADnio)
+* [Diagrama de Classes]()
 ## Casos de uso
 * [UC001 - Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/UC001---Cadastro)
 * [UC002 - Buscar](https://github.com/unifgabsantos/Mecanico/wiki/UC002---Buscar)
