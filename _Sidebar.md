@@ -14,9 +14,9 @@
 ## Diagrama de Sequência
 * [UC001 - Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastrar)
 * [UC002 - Buscar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Buscar)
-* [UC003 - Contatar]()
-* [UC004 - Pagar]()
-* [UC005 - Avaliar]()
+* [UC003 - Contatar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Contatar)
+* [UC004 - Pagar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Pagar)
+* [UC005 - Avaliar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Avaliar)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
