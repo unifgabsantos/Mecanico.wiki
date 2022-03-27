@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/unifgabsantos/Mecanico/main/caso_uso/Diagrama_De_Classes.png)
+![](https://raw.githubusercontent.com/unifgabsantos/Mecanico/main/caso_uso/Classes.png)
