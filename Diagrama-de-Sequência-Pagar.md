@@ -1,1 +1,1 @@
-![](https://github.com/unifgabsantos/Mecanico/blob/main/Sequencia/Avaliar.png)
+![](https://github.com/unifgabsantos/Mecanico/blob/main/Sequencia/Pagar.png)
