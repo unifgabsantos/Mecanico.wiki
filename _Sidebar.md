@@ -11,13 +11,9 @@
 * [UC003 - Contatar](https://github.com/unifgabsantos/Mecanico/wiki/UC003---Contatar)
 * [UC004 - Pagar](https://github.com/unifgabsantos/Mecanico/wiki/UC004---Pagar)
 * [UC005 - Avaliar](https://github.com/unifgabsantos/Mecanico/wiki/UC005---Avaliar)
-
+## Diagrama de Sequência
+* [UC001 - Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastrar)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
-## Casos de uso sequencia
-* [Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
-* [Controle de informações](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
-* [Modificar Agendamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003)
-
  
