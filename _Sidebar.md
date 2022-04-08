@@ -20,10 +20,10 @@
 ## Diagrama de Estados
 * [Cliente](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Cliente)
 * [Mecânico](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Mec%C3%A2nico)
-* [Negociação](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Contatar)
-* [Chat](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Pagar)
-* [Mensagem](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Avaliar)
-* [Pagamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Avaliar)
+* [Negociação](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Negocia%C3%A7%C3%A3o)
+* [Chat](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Chat)
+* [Mensagem](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Mensagem)
+* [Pagamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Pagamento)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
