@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/unifgabsantos/Mecanico/main/Estados/Imagens/Chat.png)
