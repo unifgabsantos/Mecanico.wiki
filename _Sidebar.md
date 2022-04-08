@@ -18,8 +18,8 @@
 * [UC004 - Pagar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Pagar)
 * [UC005 - Avaliar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Avaliar)
 ## Diagrama de Estados
-* [Cliente](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Cadastrar)
-* [Mecânico](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Buscar)
+* [Cliente](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Cliente)
+* [Mecânico](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Mec%C3%A2nico)
 * [Negociação](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Contatar)
 * [Chat](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Pagar)
 * [Mensagem](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Sequ%C3%AAncia-Avaliar)
