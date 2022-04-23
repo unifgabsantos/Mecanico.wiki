@@ -26,7 +26,7 @@
 * [Pagamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Pagamento)
 ## Diagrama de Atividades
 * [Sistema](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Atividades-Sistema)
-* [Metodo Cadastrar]()
+* [Metodo Cadastrar](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Atividades-Cadastrar)
 * [Metodo Buscar CEP](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Atividades-Buscar-CEP)
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
