@@ -1,0 +1,1 @@
+![](https://github.com/unifgabsantos/Mecanico/blob/main/Atividades/Sistema.png)
