@@ -24,7 +24,8 @@
 * [Chat](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Chat)
 * [Mensagem](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Mensagem)
 * [Pagamento](https://github.com/unifgabsantos/Mecanico/wiki/Diagrama-de-Estados---Pagamento)
+## Diagrama de Atividades
 ## Sobre
 * [A Equipe](https://github.com/unifgabsantos/Mecanico/wiki/Equipe)
 * [O Projeto](https://github.com/unifgabsantos/Mecanico/wiki/Sobre)
- 
+
