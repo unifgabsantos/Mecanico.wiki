@@ -1,1 +1,1 @@
-.
+![](https://github.com/unifgabsantos/Mecanico/blob/main/Atividades/Diagramas-Cadastrar.png).
